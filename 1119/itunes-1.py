@@ -1,7 +1,8 @@
 import requests
 url = 'https://itunes.apple.com/search'
+term = input('請輸入查詢關鍵字：')
 params = {
-    'term':'伍佰',
+    'term':term,
     'country':'TW',
     'media': 'music',
     'entity': 'album',
