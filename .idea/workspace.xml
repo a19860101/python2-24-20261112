@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5b2b4604-4b06-4c07-b311-92da14c3af8f" name="Changes" comment="iTunes API">
-      <change afterPath="$PROJECT_DIR$/1119/weather.py" afterDir="false" />
+    <list default="true" id="5b2b4604-4b06-4c07-b311-92da14c3af8f" name="Changes" comment="20261119">
+      <change afterPath="$PROJECT_DIR$/1124/get-img.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/1124/weather-2.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/1119/itunes-1.py" beforeDir="false" afterPath="$PROJECT_DIR$/1119/itunes-1.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,75 +25,75 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "a19860101"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;a19860101&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/a19860101/python2-24-20261112.git",
-    "accountId": "1d229b0c-60fa-4b03-9e75-c1ea4140de49"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/a19860101/python2-24-20261112.git&quot;,
+    &quot;accountId&quot;: &quot;1d229b0c-60fa-4b03-9e75-c1ea4140de49&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000000000749" />
-      <entry key="MS500" value="1.0037575291740186" />
-      <entry key="S2" value="1.2503079197452007" />
-      <entry key="S5" value="1.6771886645909926" />
-      <entry key="S10" value="2.2174863963777747" />
-      <entry key="S30" value="3.9223506184455035" />
-      <entry key="S60" value="6.149916167553984" />
-      <entry key="M2" value="9.264292717896769" />
-      <entry key="M5" value="14.332890571412992" />
-      <entry key="M10" value="21.587828718894638" />
-      <entry key="M15" value="29.67204547910189" />
-      <entry key="M30" value="62.38426730313795" />
-      <entry key="H1" value="152.14691336667227" />
-      <entry key="H2" value="332.95996026486347" />
-      <entry key="H4" value="572.672137234683" />
-      <entry key="D1" value="994.7076564106184" />
-      <entry key="W1" value="1104.279656878095" />
+      <entry key="MS100" value="1.0000049299348093" />
+      <entry key="MS500" value="1.0868101117137172" />
+      <entry key="S2" value="1.5815956686063324" />
+      <entry key="S5" value="2.2448471673335955" />
+      <entry key="S10" value="3.2125422561852406" />
+      <entry key="S30" value="5.899375451234772" />
+      <entry key="S60" value="9.815282586331925" />
+      <entry key="M2" value="17.20040701845188" />
+      <entry key="M5" value="30.985024757280875" />
+      <entry key="M10" value="47.34222976053008" />
+      <entry key="M15" value="64.24596619233014" />
+      <entry key="M30" value="113.79380859276736" />
+      <entry key="H1" value="207.39360510722204" />
+      <entry key="H2" value="389.4023673972593" />
+      <entry key="H4" value="656.5170483877097" />
+      <entry key="D1" value="1187.8280232579054" />
+      <entry key="W1" value="1335.9540030325334" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="5.895699134808894E-276" />
-      <entry key="S30" value="2.594438349372541E-92" />
-      <entry key="S60" value="2.448933205960442E-46" />
-      <entry key="M2" value="2.5838397379937702E-23" />
-      <entry key="M5" value="1.8153827737752942E-9" />
-      <entry key="M10" value="8.038076545082043E-5" />
-      <entry key="M15" value="0.002944889800014295" />
-      <entry key="M30" value="0.11662668939360303" />
-      <entry key="H1" value="0.8780605559012552" />
-      <entry key="H2" value="3.0467081775843337" />
-      <entry key="H4" value="6.428652579011601" />
-      <entry key="D1" value="12.934543633828934" />
-      <entry key="W1" value="14.68346141613809" />
+      <entry key="S2" value="2.5005517002026026E-298" />
+      <entry key="S5" value="9.349738199344435E-120" />
+      <entry key="S10" value="3.5136897974979485E-60" />
+      <entry key="S30" value="2.2368585806187943E-20" />
+      <entry key="S60" value="2.0919470035110643E-10" />
+      <entry key="M2" value="2.0398494846495567E-5" />
+      <entry key="M5" value="0.020922360971122697" />
+      <entry key="M10" value="0.2768251360295403" />
+      <entry key="M15" value="0.79519343395615" />
+      <entry key="M30" value="2.723738947041797" />
+      <entry key="H1" value="5.666340376659553" />
+      <entry key="H2" value="9.470189672234607" />
+      <entry key="H4" value="14.145481733244804" />
+      <entry key="D1" value="23.06756729275752" />
+      <entry key="W1" value="25.547068423702868" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8066417592221263" />
-      <entry key="MS500" value="0.9583318258915925" />
-      <entry key="S2" value="1.1331470538590367" />
-      <entry key="S5" value="1.557433153822667" />
-      <entry key="S10" value="2.1323370705166913" />
-      <entry key="S30" value="3.876082297909804" />
-      <entry key="S60" value="6.1136794261988" />
-      <entry key="M2" value="9.23591259868016" />
-      <entry key="M5" value="14.31493354697216" />
-      <entry key="M10" value="21.575428857706047" />
-      <entry key="M15" value="29.66419070224423" />
-      <entry key="M30" value="62.4892349668923" />
-      <entry key="H1" value="153.0094182497248" />
-      <entry key="H2" value="335.9884561255087" />
-      <entry key="H4" value="579.0842461766106" />
-      <entry key="D1" value="1007.6371166862566" />
-      <entry key="W1" value="1118.962303017196" />
+      <entry key="MS100" value="5.467671648834353E-6" />
+      <entry key="MS500" value="0.12575783995093698" />
+      <entry key="S2" value="1.0129510308646832" />
+      <entry key="S5" value="1.9142816621957714" />
+      <entry key="S10" value="2.998155104923275" />
+      <entry key="S30" value="5.784278824687553" />
+      <entry key="S60" value="9.712274456879438" />
+      <entry key="M2" value="17.106076920710024" />
+      <entry key="M5" value="30.936753240197586" />
+      <entry key="M10" value="47.56344371322518" />
+      <entry key="M15" value="64.9898166293461" />
+      <entry key="M30" value="116.47348577435909" />
+      <entry key="H1" value="213.02412784427887" />
+      <entry key="H2" value="398.84311519189293" />
+      <entry key="H4" value="670.6394005073623" />
+      <entry key="D1" value="1210.888835637854" />
+      <entry key="W1" value="1361.4999879075335" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -117,13 +117,16 @@
     "Python.1112-4.executor": "Run",
     "Python.1112.executor": "Run",
     "Python.591.executor": "Run",
+    "Python.get-img.executor": "Run",
     "Python.itunes-1.executor": "Run",
     "Python.kkday.executor": "Run",
     "Python.opendata.executor": "Run",
     "Python.requests-1.executor": "Run",
     "Python.requests-2.executor": "Run",
     "Python.requests-3.executor": "Run",
+    "Python.test.executor": "Run",
     "Python.urllib_quote.executor": "Run",
+    "Python.weather-2.executor": "Run",
     "Python.weather.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -160,7 +163,8 @@
       <updated>1794481557773</updated>
       <workItem from="1794481559626" duration="9395000" />
       <workItem from="1794911641696" duration="10934000" />
-      <workItem from="1795083048469" duration="11698000" />
+      <workItem from="1795083048469" duration="12209000" />
+      <workItem from="1795515943736" duration="6425000" />
     </task>
     <task id="LOCAL-00001" summary="first">
       <option name="closed" value="true" />
@@ -178,7 +182,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795091704019</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="20261119">
+      <option name="closed" value="true" />
+      <created>1795095280851</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1795095280851</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -187,11 +199,15 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="first" />
     <MESSAGE value="iTunes API" />
-    <option name="LAST_COMMIT_MESSAGE" value="iTunes API" />
+    <MESSAGE value="20261119" />
+    <option name="LAST_COMMIT_MESSAGE" value="20261119" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/PythonProject$1112_3.coverage" NAME="1112-3 Coverage Results" MODIFIED="1794488714777" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$test.coverage" NAME="test Coverage Results" MODIFIED="1795518133928" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
     <SUITE FILE_PATH="coverage/PythonProject$opendata.coverage" NAME="opendata Coverage Results" MODIFIED="1794913987374" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
+    <SUITE FILE_PATH="coverage/PythonProject$weather_2.coverage" NAME="weather-2 Coverage Results" MODIFIED="1795518516856" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
+    <SUITE FILE_PATH="coverage/PythonProject$get_img.coverage" NAME="get-img Coverage Results" MODIFIED="1795522253884" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
     <SUITE FILE_PATH="coverage/PythonProject$requests_3.coverage" NAME="requests-3 Coverage Results" MODIFIED="1795089606254" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1119" />
     <SUITE FILE_PATH="coverage/PythonProject$002.coverage" NAME="002 Coverage Results" MODIFIED="1794912821174" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
     <SUITE FILE_PATH="coverage/PythonProject$591.coverage" NAME="591 Coverage Results" MODIFIED="1795083655586" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
