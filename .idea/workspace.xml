@@ -4,10 +4,18 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5b2b4604-4b06-4c07-b311-92da14c3af8f" name="Changes" comment="20261119">
-      <change afterPath="$PROJECT_DIR$/1124/get-img.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/1124/weather-2.py" afterDir="false" />
+    <list default="true" id="5b2b4604-4b06-4c07-b311-92da14c3af8f" name="Changes" comment="20261124">
+      <change afterPath="$PROJECT_DIR$/1124/get-img-ajax.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/1124/get-img-urllib.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/1126/nike-1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/1126/nike-2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/1126/selenium-1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/1126/selenium-2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/1126/selenium-3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/1126/selenium-4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/1126/selenium-scroll.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/1124/get-img.py" beforeDir="false" afterPath="$PROJECT_DIR$/1124/get-img-requests.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,61 +47,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000049299348093" />
-      <entry key="MS500" value="1.0868101117137172" />
-      <entry key="S2" value="1.5815956686063324" />
-      <entry key="S5" value="2.2448471673335955" />
-      <entry key="S10" value="3.2125422561852406" />
-      <entry key="S30" value="5.899375451234772" />
-      <entry key="S60" value="9.815282586331925" />
-      <entry key="M2" value="17.20040701845188" />
-      <entry key="M5" value="30.985024757280875" />
-      <entry key="M10" value="47.34222976053008" />
-      <entry key="M15" value="64.24596619233014" />
-      <entry key="M30" value="113.79380859276736" />
-      <entry key="H1" value="207.39360510722204" />
-      <entry key="H2" value="389.4023673972593" />
-      <entry key="H4" value="656.5170483877097" />
-      <entry key="D1" value="1187.8280232579054" />
-      <entry key="W1" value="1335.9540030325334" />
+      <entry key="MS100" value="1.0000746582742652" />
+      <entry key="MS500" value="1.1816073053859655" />
+      <entry key="S2" value="2.089486868800675" />
+      <entry key="S5" value="2.986981602309662" />
+      <entry key="S10" value="4.007348315260316" />
+      <entry key="S30" value="6.211148650757119" />
+      <entry key="S60" value="7.368473968665852" />
+      <entry key="M2" value="8.418351959183397" />
+      <entry key="M5" value="12.475464696877463" />
+      <entry key="M10" value="20.760007844409678" />
+      <entry key="M15" value="29.58716833992223" />
+      <entry key="M30" value="58.115375904551684" />
+      <entry key="H1" value="124.40567743461624" />
+      <entry key="H2" value="281.53094435910293" />
+      <entry key="H4" value="581.6212865934606" />
+      <entry key="D1" value="1417.9006525437242" />
+      <entry key="W1" value="1702.7297838613067" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="2.5005517002026026E-298" />
-      <entry key="S5" value="9.349738199344435E-120" />
-      <entry key="S10" value="3.5136897974979485E-60" />
-      <entry key="S30" value="2.2368585806187943E-20" />
-      <entry key="S60" value="2.0919470035110643E-10" />
-      <entry key="M2" value="2.0398494846495567E-5" />
-      <entry key="M5" value="0.020922360971122697" />
-      <entry key="M10" value="0.2768251360295403" />
-      <entry key="M15" value="0.79519343395615" />
-      <entry key="M30" value="2.723738947041797" />
-      <entry key="H1" value="5.666340376659553" />
-      <entry key="H2" value="9.470189672234607" />
-      <entry key="H4" value="14.145481733244804" />
-      <entry key="D1" value="23.06756729275752" />
-      <entry key="W1" value="25.547068423702868" />
+      <entry key="S2" value="2.244433704905783E-98" />
+      <entry key="S5" value="1.2162315411686408E-39" />
+      <entry key="S10" value="4.853219288564677E-20" />
+      <entry key="S30" value="5.923034442809708E-7" />
+      <entry key="S60" value="0.0011978609984542711" />
+      <entry key="M2" value="0.05747974323767894" />
+      <entry key="M5" value="0.6181016801412909" />
+      <entry key="M10" value="1.599027955742117" />
+      <entry key="M15" value="2.5426623416335015" />
+      <entry key="M30" value="4.976249300802062" />
+      <entry key="H1" value="8.365466514139703" />
+      <entry key="H2" value="13.148921485717146" />
+      <entry key="H4" value="19.87456617674029" />
+      <entry key="D1" value="35.84167224020972" />
+      <entry key="W1" value="41.020262219562824" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="5.467671648834353E-6" />
-      <entry key="MS500" value="0.12575783995093698" />
-      <entry key="S2" value="1.0129510308646832" />
-      <entry key="S5" value="1.9142816621957714" />
-      <entry key="S10" value="2.998155104923275" />
-      <entry key="S30" value="5.784278824687553" />
-      <entry key="S60" value="9.712274456879438" />
-      <entry key="M2" value="17.106076920710024" />
-      <entry key="M5" value="30.936753240197586" />
-      <entry key="M10" value="47.56344371322518" />
-      <entry key="M15" value="64.9898166293461" />
-      <entry key="M30" value="116.47348577435909" />
-      <entry key="H1" value="213.02412784427887" />
-      <entry key="H2" value="398.84311519189293" />
-      <entry key="H4" value="670.6394005073623" />
-      <entry key="D1" value="1210.888835637854" />
-      <entry key="W1" value="1361.4999879075335" />
+      <entry key="MS100" value="0.8067058588535435" />
+      <entry key="MS500" value="1.1342163994750492" />
+      <entry key="S2" value="2.0616137472811187" />
+      <entry key="S5" value="2.943734811390995" />
+      <entry key="S10" value="3.9663991908741316" />
+      <entry key="S30" value="6.189467055846795" />
+      <entry key="S60" value="7.357376969756746" />
+      <entry key="M2" value="8.467669830020574" />
+      <entry key="M5" value="13.082670136080594" />
+      <entry key="M10" value="22.346088115319958" />
+      <entry key="M15" value="32.11625211031223" />
+      <entry key="M30" value="63.07681561110348" />
+      <entry key="H1" value="132.7537845466803" />
+      <entry key="H2" value="294.6595420231297" />
+      <entry key="H4" value="601.4752122407727" />
+      <entry key="D1" value="1453.7341423995847" />
+      <entry key="W1" value="1743.7486461954923" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -117,13 +125,22 @@
     "Python.1112-4.executor": "Run",
     "Python.1112.executor": "Run",
     "Python.591.executor": "Run",
+    "Python.get-img-ajax.executor": "Run",
+    "Python.get-img-urllib.executor": "Run",
     "Python.get-img.executor": "Run",
     "Python.itunes-1.executor": "Run",
     "Python.kkday.executor": "Run",
+    "Python.nike-1.executor": "Run",
+    "Python.nike-2.executor": "Run",
     "Python.opendata.executor": "Run",
     "Python.requests-1.executor": "Run",
     "Python.requests-2.executor": "Run",
     "Python.requests-3.executor": "Run",
+    "Python.selenium-1.executor": "Run",
+    "Python.selenium-2.executor": "Run",
+    "Python.selenium-3.executor": "Run",
+    "Python.selenium-4.executor": "Run",
+    "Python.selenium-scroll.executor": "Run",
     "Python.test.executor": "Run",
     "Python.urllib_quote.executor": "Run",
     "Python.weather-2.executor": "Run",
@@ -164,7 +181,8 @@
       <workItem from="1794481559626" duration="9395000" />
       <workItem from="1794911641696" duration="10934000" />
       <workItem from="1795083048469" duration="12209000" />
-      <workItem from="1795515943736" duration="6425000" />
+      <workItem from="1795515943736" duration="11592000" />
+      <workItem from="1795689689132" duration="10287000" />
     </task>
     <task id="LOCAL-00001" summary="first">
       <option name="closed" value="true" />
@@ -190,7 +208,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795095280851</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="20261124">
+      <option name="closed" value="true" />
+      <created>1795522405567</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1795522405567</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -200,28 +226,38 @@
     <MESSAGE value="first" />
     <MESSAGE value="iTunes API" />
     <MESSAGE value="20261119" />
-    <option name="LAST_COMMIT_MESSAGE" value="20261119" />
+    <MESSAGE value="20261124" />
+    <option name="LAST_COMMIT_MESSAGE" value="20261124" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/PythonProject$1112_3.coverage" NAME="1112-3 Coverage Results" MODIFIED="1794488714777" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$test.coverage" NAME="test Coverage Results" MODIFIED="1795518133928" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
-    <SUITE FILE_PATH="coverage/PythonProject$opendata.coverage" NAME="opendata Coverage Results" MODIFIED="1794913987374" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
-    <SUITE FILE_PATH="coverage/PythonProject$weather_2.coverage" NAME="weather-2 Coverage Results" MODIFIED="1795518516856" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
-    <SUITE FILE_PATH="coverage/PythonProject$get_img.coverage" NAME="get-img Coverage Results" MODIFIED="1795522253884" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
     <SUITE FILE_PATH="coverage/PythonProject$requests_3.coverage" NAME="requests-3 Coverage Results" MODIFIED="1795089606254" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1119" />
     <SUITE FILE_PATH="coverage/PythonProject$002.coverage" NAME="002 Coverage Results" MODIFIED="1794912821174" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
+    <SUITE FILE_PATH="coverage/PythonProject$selenium_2.coverage" NAME="selenium-2 Coverage Results" MODIFIED="1795690985720" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1126" />
     <SUITE FILE_PATH="coverage/PythonProject$591.coverage" NAME="591 Coverage Results" MODIFIED="1795083655586" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
-    <SUITE FILE_PATH="coverage/PythonProject$1112_2.coverage" NAME="1112-2 Coverage Results" MODIFIED="1794485426491" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/PythonProject$001.coverage" NAME="001 Coverage Results" MODIFIED="1794912242872" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
     <SUITE FILE_PATH="coverage/PythonProject$1112.coverage" NAME="1112 Coverage Results" MODIFIED="1794484840098" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$get_img_ajax.coverage" NAME="get-img-ajax Coverage Results" MODIFIED="1795527573781" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
     <SUITE FILE_PATH="coverage/PythonProject$104_2.coverage" NAME="104-2 Coverage Results" MODIFIED="1794921483413" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
     <SUITE FILE_PATH="coverage/PythonProject$requests_2.coverage" NAME="requests-2 Coverage Results" MODIFIED="1795088384619" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1119" />
     <SUITE FILE_PATH="coverage/PythonProject$weather.coverage" NAME="weather Coverage Results" MODIFIED="1795095236893" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1119" />
+    <SUITE FILE_PATH="coverage/PythonProject$selenium_3.coverage" NAME="selenium-3 Coverage Results" MODIFIED="1795692165069" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1126" />
     <SUITE FILE_PATH="coverage/PythonProject$kkday.coverage" NAME="kkday Coverage Results" MODIFIED="1794916559348" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
     <SUITE FILE_PATH="coverage/PythonProject$104.coverage" NAME="104 Coverage Results" MODIFIED="1794919387773" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
+    <SUITE FILE_PATH="coverage/PythonProject$selenium_1.coverage" NAME="selenium-1 Coverage Results" MODIFIED="1795690517660" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1126" />
+    <SUITE FILE_PATH="coverage/PythonProject$opendata.coverage" NAME="opendata Coverage Results" MODIFIED="1794913987374" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
+    <SUITE FILE_PATH="coverage/PythonProject$nike_1.coverage" NAME="nike-1 Coverage Results" MODIFIED="1795696563010" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1126" />
+    <SUITE FILE_PATH="coverage/PythonProject$weather_2.coverage" NAME="weather-2 Coverage Results" MODIFIED="1795518516856" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
+    <SUITE FILE_PATH="coverage/PythonProject$get_img.coverage" NAME="get-img Coverage Results" MODIFIED="1795522253884" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
+    <SUITE FILE_PATH="coverage/PythonProject$selenium_scroll.coverage" NAME="selenium-scroll Coverage Results" MODIFIED="1795699957880" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1126" />
+    <SUITE FILE_PATH="coverage/PythonProject$1112_2.coverage" NAME="1112-2 Coverage Results" MODIFIED="1794485426491" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PythonProject$001.coverage" NAME="001 Coverage Results" MODIFIED="1794912242872" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
+    <SUITE FILE_PATH="coverage/PythonProject$get_img_urllib.coverage" NAME="get-img-urllib Coverage Results" MODIFIED="1795523485688" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
+    <SUITE FILE_PATH="coverage/PythonProject$nike_2.coverage" NAME="nike-2 Coverage Results" MODIFIED="1795698505477" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1126" />
     <SUITE FILE_PATH="coverage/PythonProject$itunes_1.coverage" NAME="itunes-1 Coverage Results" MODIFIED="1795092224920" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1119" />
     <SUITE FILE_PATH="coverage/PythonProject$1112_4.coverage" NAME="1112-4 Coverage Results" MODIFIED="1794490036394" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$urllib_quote.coverage" NAME="urllib_quote Coverage Results" MODIFIED="1794921399219" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
     <SUITE FILE_PATH="coverage/PythonProject$requests_1.coverage" NAME="requests-1 Coverage Results" MODIFIED="1795087508832" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1119" />
+    <SUITE FILE_PATH="coverage/PythonProject$selenium_4.coverage" NAME="selenium-4 Coverage Results" MODIFIED="1795693548026" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1126" />
   </component>
 </project>
