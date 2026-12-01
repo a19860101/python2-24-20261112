@@ -19,9 +19,17 @@ time.sleep(2)
 # time.sleep(5)
 p_number = 0
 while True:
-    driver.execute_script("window.scrollTo(0, document.body.scrollHeight - 1500);")
-    # driver.execute_script("window.scrollBy(0,4000)")
-    time.sleep(3)
+    driver.execute_script("window.scrollBy(0,window.innerHeight )")
+    time.sleep(1)
+    driver.execute_script("window.scrollBy(0,window.innerHeight )")
+    time.sleep(1)
+    driver.execute_script("window.scrollBy(0,window.innerHeight )")
+    time.sleep(1)
+    driver.execute_script("window.scrollBy(0,window.innerHeight )")
+    time.sleep(1)
+    driver.execute_script("window.scrollBy(0,window.innerHeight )")
+    time.sleep(1)
+    # driver.execute_script("window.scrollBy(0,6000)")
     products = driver.find_elements(By.CLASS_NAME, 'product-card')
     if p_number == len(products):
         break
