@@ -36,8 +36,15 @@ print(data)
 # plt.show()
 
 # 找出旅遊人次最高的月份
-idx = data['Japan'].idxmax()
-month = data.loc[idx, 'Month']
-people = data.loc[idx, 'Japan']
-print(f'日本115年旅遊人次最高月份為{month}')
-print(f'人次為{people}')
+# idx = data['Japan'].idxmax()
+# month = data.loc[idx, 'Month']
+# people = data.loc[idx, 'Japan']
+# print(f'日本115年旅遊人次最高月份為{month}')
+# print(f'人次為{people}')
+
+# 熱門旅遊
+countries = data.loc[:,'Japan':'Singapore']
+total =countries.sum()
+result = total.sort_values()
+
+print(total)
