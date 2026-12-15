@@ -11,10 +11,26 @@ print(data)
 
 
 # 旅遊趨勢
-dataX = data['Month']
+# dataX = data['Month']
 # 可自行更換國家
-dataY = data['Thailand']
-plt.plot(dataX, dataY, marker='o', markersize='5')
-plt.xticks(dataX)
-plt.grid( alpha=0.3)
+# dataY = data['Thailand']
+# plt.plot(dataX, dataY, marker='o', markersize='5')
+# plt.xticks(dataX)
+# plt.grid( alpha=0.3)
+# plt.show()
+
+# 日本韓國趨勢比較
+dataX = data['Month']
+data_japan = data['Japan']
+data_korea = data['Korea']
+
+plt.plot(dataX, data_japan, marker='o', label='日本')
+plt.plot(dataX, data_korea, marker='o', label='韓國')
+
+plt.title('日本韓國旅客人數比較')
+plt.xlabel('月份')
+plt.ylabel('人次')
+plt.legend()
+plt.grid(alpha=0.4)
+
 plt.show()

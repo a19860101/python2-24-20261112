@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5b2b4604-4b06-4c07-b311-92da14c3af8f" name="Changes" comment="20261208">
-      <change afterPath="$PROJECT_DIR$/1201/scroll-test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/1208/pandas-6.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/1208/pandas-7.py" afterDir="false" />
+    <list default="true" id="5b2b4604-4b06-4c07-b311-92da14c3af8f" name="Changes" comment="20261215">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/1215/matplotlib-3.py" beforeDir="false" afterPath="$PROJECT_DIR$/1215/matplotlib-3.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,61 +38,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.00000064818155" />
-      <entry key="S2" value="1.0347935105546588" />
-      <entry key="S5" value="1.4409552453765424" />
-      <entry key="S10" value="2.2119872404128804" />
-      <entry key="S30" value="5.642321354528812" />
-      <entry key="S60" value="10.543810843839633" />
-      <entry key="M2" value="16.52339225686788" />
-      <entry key="M5" value="24.344953696811462" />
-      <entry key="M10" value="32.17214792674653" />
-      <entry key="M15" value="40.457887038093574" />
-      <entry key="M30" value="74.96164783529609" />
-      <entry key="H1" value="167.58646170022402" />
-      <entry key="H2" value="360.36690998628967" />
-      <entry key="H4" value="705.9104642643376" />
-      <entry key="D1" value="1975.8953217159615" />
-      <entry key="W1" value="2528.133118011356" />
+      <entry key="MS100" value="1.0001100984845694" />
+      <entry key="MS500" value="1.1998576947410404" />
+      <entry key="S2" value="2.084314892721002" />
+      <entry key="S5" value="2.9123843601712145" />
+      <entry key="S10" value="4.710597553901307" />
+      <entry key="S30" value="11.930793842327054" />
+      <entry key="S60" value="17.37794951215959" />
+      <entry key="M2" value="21.796018210503895" />
+      <entry key="M5" value="32.02460537976796" />
+      <entry key="M10" value="51.803597601357325" />
+      <entry key="M15" value="69.62254932480622" />
+      <entry key="M30" value="115.46423375828333" />
+      <entry key="H1" value="199.63447217099858" />
+      <entry key="H2" value="374.34305734140185" />
+      <entry key="H4" value="719.1062008629028" />
+      <entry key="D1" value="2159.723701169892" />
+      <entry key="W1" value="2848.0195203374396" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="6.3035403694981265E-109" />
-      <entry key="S5" value="5.246066789034662E-44" />
-      <entry key="S10" value="2.2904293896635745E-22" />
-      <entry key="S30" value="6.118415538870764E-8" />
-      <entry key="S60" value="2.4735431144438973E-4" />
-      <entry key="M2" value="0.01572755550576442" />
-      <entry key="M5" value="0.19152251635121467" />
-      <entry key="M10" value="0.5150934174807332" />
-      <entry key="M15" value="0.9199286732365595" />
-      <entry key="M30" value="2.549377118642604" />
-      <entry key="H1" value="5.953305381005991" />
-      <entry key="H2" value="11.845794857755962" />
-      <entry key="H4" value="21.39437522243357" />
-      <entry key="D1" value="50.942797355451546" />
-      <entry key="W1" value="62.66744080065146" />
+      <entry key="MS100" value="1.386301368407353E-94" />
+      <entry key="MS500" value="1.691887689352645E-19" />
+      <entry key="S2" value="2.028116426567175E-5" />
+      <entry key="S5" value="0.013268968192813804" />
+      <entry key="S10" value="0.11519100743032773" />
+      <entry key="S30" value="0.48656349852355" />
+      <entry key="S60" value="0.6975410371609327" />
+      <entry key="M2" value="0.8351892223922367" />
+      <entry key="M5" value="0.93057957168771" />
+      <entry key="M10" value="0.9790914000263305" />
+      <entry key="M15" value="1.0724897179262969" />
+      <entry key="M30" value="1.9057221966816758" />
+      <entry key="H1" value="4.896645739782584" />
+      <entry key="H2" value="11.434447130810787" />
+      <entry key="H4" value="22.559013237395927" />
+      <entry key="D1" value="59.26117453234591" />
+      <entry key="W1" value="74.83977487903383" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.15496346249237333" />
-      <entry key="MS500" value="0.6887250264900621" />
-      <entry key="S2" value="0.9237829746643275" />
-      <entry key="S5" value="1.2915802827763205" />
-      <entry key="S10" value="2.0502491534886613" />
-      <entry key="S30" value="5.492178185851333" />
-      <entry key="S60" value="10.412009785726893" />
-      <entry key="M2" value="16.44138592708972" />
-      <entry key="M5" value="24.480347297198303" />
-      <entry key="M10" value="32.65066233295202" />
-      <entry key="M15" value="41.348021838513155" />
-      <entry key="M30" value="77.48662071892434" />
-      <entry key="H1" value="173.51658668700384" />
-      <entry key="H2" value="372.1901332529882" />
-      <entry key="H4" value="727.2830473004002" />
-      <entry key="D1" value="2026.82759941778" />
-      <entry key="W1" value="2590.7986187157835" />
+      <entry key="MS100" value="0.026830770995713526" />
+      <entry key="MS500" value="0.5668825256194545" />
+      <entry key="S2" value="1.7275606267781853" />
+      <entry key="S5" value="2.7194649083064055" />
+      <entry key="S10" value="4.647682070620048" />
+      <entry key="S30" value="12.259194611173108" />
+      <entry key="S60" value="17.96209436010779" />
+      <entry key="M2" value="22.561113049231242" />
+      <entry key="M5" value="32.912257746933776" />
+      <entry key="M10" value="52.74388588966496" />
+      <entry key="M15" value="70.65794499262921" />
+      <entry key="M30" value="117.33667535122267" />
+      <entry key="H1" value="204.5018070320672" />
+      <entry key="H2" value="385.751288783755" />
+      <entry key="H4" value="741.6412519357802" />
+      <entry key="D1" value="2218.9730994621627" />
+      <entry key="W1" value="2922.857071392289" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -124,6 +122,9 @@
     "Python.itunes-1.executor": "Run",
     "Python.json-normallize.executor": "Run",
     "Python.kkday.executor": "Run",
+    "Python.matplotlib-1.executor": "Run",
+    "Python.matplotlib-2.executor": "Run",
+    "Python.matplotlib-3.executor": "Run",
     "Python.nike-1.executor": "Run",
     "Python.nike-2.executor": "Run",
     "Python.opendata.executor": "Run",
@@ -134,6 +135,7 @@
     "Python.pandas-5.executor": "Run",
     "Python.pandas-6.executor": "Run",
     "Python.pandas-7.executor": "Run",
+    "Python.pandas-8.executor": "Run",
     "Python.requests-1.executor": "Run",
     "Python.requests-2.executor": "Run",
     "Python.requests-3.executor": "Run",
@@ -153,7 +155,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/zac/PycharmProjects/PythonProject/1208",
+    "last_opened_file_path": "C:/Users/zac/PycharmProjects/PythonProject/1215",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -167,6 +169,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\zac\PycharmProjects\PythonProject\1215" />
       <recent name="C:\Users\zac\PycharmProjects\PythonProject\1208" />
       <recent name="C:\Users\zac\PycharmProjects\PythonProject\1203" />
     </key>
@@ -194,7 +197,8 @@
       <workItem from="1795515943736" duration="11592000" />
       <workItem from="1795689689132" duration="10310000" />
       <workItem from="1796120092625" duration="6402000" />
-      <workItem from="1796726347348" duration="7361000" />
+      <workItem from="1796726347348" duration="11111000" />
+      <workItem from="1797330906989" duration="78000" />
     </task>
     <task id="LOCAL-00001" summary="first">
       <option name="closed" value="true" />
@@ -252,7 +256,47 @@
       <option name="project" value="LOCAL" />
       <updated>1796727905993</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="20261208">
+      <option name="closed" value="true" />
+      <created>1796733999260</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796733999260</updated>
+    </task>
+    <task id="LOCAL-00009" summary="20261208">
+      <option name="closed" value="true" />
+      <created>1796736997517</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796736997517</updated>
+    </task>
+    <task id="LOCAL-00010" summary="20261215">
+      <option name="closed" value="true" />
+      <created>1797335602458</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1797335602458</updated>
+    </task>
+    <task id="LOCAL-00011" summary="20261215">
+      <option name="closed" value="true" />
+      <created>1797336840108</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1797336840108</updated>
+    </task>
+    <task id="LOCAL-00012" summary="20261215">
+      <option name="closed" value="true" />
+      <created>1797337770204</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1797337770204</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -266,7 +310,8 @@
     <MESSAGE value="20261126" />
     <MESSAGE value="20261203" />
     <MESSAGE value="20261208" />
-    <option name="LAST_COMMIT_MESSAGE" value="20261208" />
+    <MESSAGE value="20261215" />
+    <option name="LAST_COMMIT_MESSAGE" value="20261215" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/PythonProject$pandas_6.coverage" NAME="pandas-6 Coverage Results" MODIFIED="1796729743594" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1208" />
@@ -295,10 +340,11 @@
     <SUITE FILE_PATH="coverage/PythonProject$get_img.coverage" NAME="get-img Coverage Results" MODIFIED="1795522253884" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
     <SUITE FILE_PATH="coverage/PythonProject$selenium_scroll_3.coverage" NAME="selenium-scroll-3 Coverage Results" MODIFIED="1796126917853" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1201" />
     <SUITE FILE_PATH="coverage/PythonProject$selenium_scroll.coverage" NAME="selenium-scroll Coverage Results" MODIFIED="1795699957880" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1126" />
-    <SUITE FILE_PATH="coverage/PythonProject$pandas_7.coverage" NAME="pandas-7 Coverage Results" MODIFIED="1796733775290" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1208" />
+    <SUITE FILE_PATH="coverage/PythonProject$pandas_7.coverage" NAME="pandas-7 Coverage Results" MODIFIED="1796733908740" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1208" />
     <SUITE FILE_PATH="coverage/PythonProject$pandas_4.coverage" NAME="pandas-4 Coverage Results" MODIFIED="1796304470706" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1203" />
     <SUITE FILE_PATH="coverage/PythonProject$1112_2.coverage" NAME="1112-2 Coverage Results" MODIFIED="1794485426491" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/PythonProject$001.coverage" NAME="001 Coverage Results" MODIFIED="1794912242872" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1117" />
+    <SUITE FILE_PATH="coverage/PythonProject$pandas_8.coverage" NAME="pandas-8 Coverage Results" MODIFIED="1796736926667" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1208" />
     <SUITE FILE_PATH="coverage/PythonProject$get_img_urllib.coverage" NAME="get-img-urllib Coverage Results" MODIFIED="1795523485688" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1124" />
     <SUITE FILE_PATH="coverage/PythonProject$nike_2.coverage" NAME="nike-2 Coverage Results" MODIFIED="1795698505477" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1126" />
     <SUITE FILE_PATH="coverage/PythonProject$itunes_1.coverage" NAME="itunes-1 Coverage Results" MODIFIED="1795092224920" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/1119" />
