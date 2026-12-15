@@ -7,7 +7,7 @@ data = pd.read_csv('./出國旅客按目的地統計.csv',header=1)
 # data = pd.read_csv('./出國旅客按目的地統計.csv',skiprows=1)
 data = data.iloc[:-1]
 data['Month'] = data['Month'].astype(int)
-print(data)
+# print(data)
 
 
 # 旅遊趨勢
@@ -20,20 +20,21 @@ print(data)
 # plt.show()
 
 # 日本韓國趨勢比較
-# dataX = data['Month']
-# data_japan = data['Japan']
-# data_korea = data['Korea']
-#
-# plt.plot(dataX, data_japan, marker='o', label='日本')
-# plt.plot(dataX, data_korea, marker='o', label='韓國')
-#
-# plt.title('日本韓國旅客人數比較')
-# plt.xlabel('月份')
-# plt.ylabel('人次')
-# plt.legend()
-# plt.grid(alpha=0.4)
-#
-# plt.show()
+dataX = data['Month']
+data_japan = data['Japan']
+data_korea = data['Korea']
+
+plt.plot(dataX, data_japan, marker='o', label='日本')
+plt.plot(dataX, data_korea, marker='o', label='韓國')
+
+plt.title('日本韓國旅客人數比較')
+plt.xlabel('月份')
+plt.ylabel('人次')
+plt.legend()
+plt.grid(alpha=0.4)
+
+plt.show()
+
 
 # 找出旅遊人次最高的月份
 # idx = data['Japan'].idxmax()
