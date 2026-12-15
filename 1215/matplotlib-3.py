@@ -31,7 +31,8 @@ plt.title('日本韓國旅客人數比較')
 plt.xlabel('月份')
 plt.ylabel('人次')
 plt.legend()
-plt.grid(alpha=0.4)
+plt.xticks(dataX)
+plt.grid(axis='y',alpha=0.4, color='red', linestyle='--', linewidth=1)
 
 plt.show()
 
@@ -44,8 +45,8 @@ plt.show()
 # print(f'人次為{people}')
 
 # 熱門旅遊
-countries = data.loc[:,'Japan':'Singapore']
-total =countries.sum()
-result = total.sort_values()
+# countries = data.loc[:,'Japan':'Singapore']
+# total =countries.sum()
+# result = total.sort_values()
 
-print(total)
+# print(total)
