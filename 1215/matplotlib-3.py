@@ -20,17 +20,24 @@ print(data)
 # plt.show()
 
 # 日本韓國趨勢比較
-dataX = data['Month']
-data_japan = data['Japan']
-data_korea = data['Korea']
+# dataX = data['Month']
+# data_japan = data['Japan']
+# data_korea = data['Korea']
+#
+# plt.plot(dataX, data_japan, marker='o', label='日本')
+# plt.plot(dataX, data_korea, marker='o', label='韓國')
+#
+# plt.title('日本韓國旅客人數比較')
+# plt.xlabel('月份')
+# plt.ylabel('人次')
+# plt.legend()
+# plt.grid(alpha=0.4)
+#
+# plt.show()
 
-plt.plot(dataX, data_japan, marker='o', label='日本')
-plt.plot(dataX, data_korea, marker='o', label='韓國')
-
-plt.title('日本韓國旅客人數比較')
-plt.xlabel('月份')
-plt.ylabel('人次')
-plt.legend()
-plt.grid(alpha=0.4)
-
-plt.show()
+# 找出旅遊人次最高的月份
+idx = data['Japan'].idxmax()
+month = data.loc[idx, 'Month']
+people = data.loc[idx, 'Japan']
+print(f'日本115年旅遊人次最高月份為{month}')
+print(f'人次為{people}')
