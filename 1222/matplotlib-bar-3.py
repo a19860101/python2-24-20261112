@@ -2,8 +2,6 @@ import matplotlib.pyplot as plt
 import pandas as pd
 plt.rc('font',family='Microsoft Jhenghei',)
 
-
-
 data = pd.read_csv('出國旅客按目的地統計.csv', header=1)
 data = data.dropna(subset=['Month']).copy()
 data['Month'] = data['Month'].astype(int)
