@@ -21,8 +21,8 @@ columns = {
 }
 # 更改欄位名稱
 bike = df[list(columns)].rename(columns=columns).copy()
-
+print('所有站點',len(bike))
 # 保留營運中的站點
 bike= bike[bike['營運狀態'].astype(str) == '1'].copy()
 
-print(len(bike))
+print('營運中站點',len(bike))
